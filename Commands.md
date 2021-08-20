@@ -14,11 +14,11 @@
  -stream launch a stream to vlc (experimental)
 
 
-# Novels:
+# Novels
  -e export to epub 
 
 
-# General:
+# General
  -d download flag
 
  -mt multithreading flag.
