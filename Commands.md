@@ -19,6 +19,8 @@
 
 
 # General
+ -msk open up anime-dl.exe with the 3-task-system.
+
  -d download flag
 
  -mt multithreading flag.
