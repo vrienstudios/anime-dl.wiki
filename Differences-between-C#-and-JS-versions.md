@@ -2,7 +2,7 @@
 |             | Vidstreaming | Vidstreaming based sites | Hanime    | Twist.moe | Jkanime.net |
 |-------------|--------------|--------------------------|-----------|-----------|-------------|
 | C#          | ✅            | ✅                        | ✅         | ✅      | ❌           |
-| JS          | ✅            | ❌                        | Only URLs | ❌       | ✅           |
+| JS          | ✅            | ❌                        | ✅ | ❌       | ✅           |
 
 # Novel Support
 | Differences | AsianHobbyist.com | Wuxiaworld.co | Wuxiaworld.com | Scribblehub.com | NovelFull.com | NovelHall.com | volarenovels.com |
