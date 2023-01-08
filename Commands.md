@@ -1,38 +1,17 @@
-# Anime
- -c & -skip skip already downloaded videos
+# General Commandline commands
 
- -cc (HAnime) Continue after downloading one episode to the next available.
+The command line version of the app has been greatly simplified over the C# version, but many things are the same. 
 
- -S Search flag
+```animeDL {tag} {url} {options}```
 
- -gS GoGoAnime search
+The respective tags are nvl for novels and ani for video content. To select a site, you want to use -c {downloader name}
 
- -hS HAnime search
+For example, ```animeDL ani {membed link} -c membed -res h```
 
- -tS Twist.Moe search
-
- -stream launch a stream to vlc (experimental)
-
-
-# Novels
- -e export to epub 
-
-
-# General
- -msk open up anime-dl.exe with the 3-task-system.
-
- -d download flag
-
- -mt multithreading flag.
-
- ani & -aS anime flag
-
- nvl & -nS novel flag
-
- -h help command (outdated)
-
- -l set specific locations to export data.
-
- -resume resume downloads (not in use)
-
- -range specify ranges 0-10, 100-400, etc.
+## All options:
+	-d (sets download to true)
+	-lim {num}:{num} (selects a range to download from *starts at 0)
+	-c {downloader name} (sets a custom downloader name)
+	-cauto (for test purposes, so we can drop the tag selector and site selector later)
+	-dblk (choose to download an entire series from membed/gogoplay)
+	-res {h|l} (if not set, it defaults to ask)
