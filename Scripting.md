@@ -2,10 +2,10 @@
 - (Required)
 - Header as such:
 ```
-# name:VolareNovels
-# scraperType:nvl
-# version:0.0.1
-# siteUri:https://www.volarenovels.com/
+# name:(name)
+# scraperType:(type)
+# version:x.x.x
+# siteUri:(url)
 ```
 - SetID function:
 ```
